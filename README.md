@@ -1,1 +1,0 @@
-# ricksclips-style-shorts
